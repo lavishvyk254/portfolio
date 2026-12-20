@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="index.html">
+    <header id="site-header"></header>
+
+    <section class="hero">
+        <h1 class="hero-label">Welcome to My Personal Profile Website</h1>
+
+        <div class="hero-stage">
+            <div class="hero-line" aria-hidden="true">Natalia Wairimu</div>
+            <div class="hero-photo-wrap">
+                <!-- TOP PHOTO -->
+                <img class="hero-photo" src="images/Whatsapp.jpeg" alt="Profile photo of Natalia Wairimu Kinuthia">
+            </div>
+            <div class="hero-line outline" aria-hidden="true">Kinuthia</div>
+        </div>
+    </section>
+
+    <section class="band" id="hello">
+        <a class="scroll-badge" href="#hello" aria-label="Scroll down">&darr;</a>
+        <div class="band-inner">
+            <div>
+                <h2>Natalia Wairimu Kinuthia</h2>
+                <p>
+                    Hi, I'm Natalia Wairimu Kinuthia, a Computer Science student at Riara University. I am passionate about leveraging technology to solve real-world problems, with a growing interest in software development and computing systems. This website serves as a brief introduction to my academic journey, my skills, and the projects I enjoy building.
+                </p>
+
+                <ul class="facts">
+                    <li><span class="tick">&check;</span><strong>Computer Science</strong><span class="k">Course</span></li>
+                    <li><span class="tick">&check;</span><strong>Year 2</strong><span class="k">Year of Study</span></li>
+                    <li><span class="tick">&check;</span><strong>Riara University</strong><span class="k">University</span></li>
+                </ul>
+
+                <p id="lookingFor">
+                    🔎 Currently seeking a Web Development internship/attachment opportunity.
+                </p>
+
+                <div class="home-links">
+                    <a class="btn btn-orange" href="https://github.com/lavishvyk254" target="_blank" rel="noopener">GitHub</a>
+                    <a class="btn btn-outline-light" href="https://www.linkedin.com/in/natalia-kinuthia-2386b6437/" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+
+                <p>
+                    <button id="welcomeBtn" class="btn btn-orange">Click for a Welcome Message</button>
+                </p>
+                <p id="welcomeMessage"></p>
+            </div>
+
+            <div class="band-photo">
+                <!-- BOTTOM PHOTO (different from the top one) -->
+                <img src="images/photo2.jpg" alt="Natalia Wairimu Kinuthia">
+            </div>
+        </div>
+    </section>
+
+    <section class="featured">
+        <h2>Featured Project</h2>
+        <div class="project-grid single">
+            <div class="project-card card">
+                <h3>Roamwild Coozy Safaris</h3>
+                <p>A tour booking website for a Nairobi-based safari company.</p>
+                <p class="tech-stack">JavaScript, HTML, CSS</p>
+                <a href="https://github.com/lavishvyk254/roamwild-coozy-safaris" target="_blank" rel="noopener">View on GitHub</a>
+            </div>
+        </div>
+        <p class="center"><a class="btn" href="projects.html">View all projects</a></p>
+    </section>
+
+    <footer id="site-footer"></footer>
+    <script src="script.js"></script>
+</body>
+</html>
